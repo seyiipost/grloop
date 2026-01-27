@@ -1,0 +1,243 @@
+/* 섹션 공통 */
+.challenge-section { 
+    width:1203px;
+    margin: 0 auto;
+    text-align: center; }
+
+.challenge-section a {
+  display: block;
+  cursor: pointer; }
+
+.section-divider {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 80px auto;
+    max-width: 1203px; }
+
+.more-link {
+    display: block;
+    width:119px;
+    padding: 10px 0;
+    background-color: #96B5D1;
+    border-radius: 20px;
+    color: #fff;
+    text-align: center;
+    margin-left: auto;
+    margin-bottom: 16px;
+    margin-top: 72px; }
+
+.challenge-section .section-title { 
+    font-size: 60px;
+    color:#96B5D1;
+    font-weight: 700;
+    margin-bottom: 30px;
+    margin-top: 215px; }
+
+.challenge-section .section-sub { 
+    font-size: 23px;
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 44px; }
+
+
+/* Challenge 섹션 그리드 */
+.challenge-container {
+    width: 1197px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px; }
+
+
+.challenge-container .challenge-side {
+    display: flex;
+    flex-direction: column;
+    gap: 5px; }
+
+.challenge-container .side-item .img-wrapper {
+    border-radius: 20px;
+    overflow: hidden; }
+
+.challenge-container .img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px; }
+
+
+.challenge-container .challenge-label {
+    margin-top: 17px;
+    font-size: 23px;
+    font-weight: 700;
+    color: #333;
+    text-align: left; }
+
+
+
+/* News 섹션 그리드 (4열 구성) */
+
+.news-section2 { 
+    width: 1200px;
+    margin:0 auto ;
+    text-align: center;
+    margin-bottom: 192px; }
+
+.news-section2 .section-title { 
+    font-size: 60px;
+    font-weight: 700;
+    margin-top: 191px;
+    color:#96B5D1; }
+
+.news-section2 .section-sub {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 23px;
+    color: #333;
+    font-weight: 700; }
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px; }
+
+.news-img-box {
+    aspect-ratio: 1.5 / 1;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 17px; }
+
+.news-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; }
+
+.news-title {
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 8px 0;
+    color: #333;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden; }
+
+.news-date {
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+    text-align: right; }
+
+
+
+@media (max-width: 1024px) {
+
+
+/* 섹션 공통 */
+.challenge-section { 
+    width:100%; }
+
+.section-divider {
+    max-width: 95%; }
+
+
+/* Challenge 섹션 그리드 */
+.challenge-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; }
+
+.challenge-container .challenge-side { 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%; }
+
+.side-item {
+    width: calc(50% - 10px);
+    flex: 1; }
+
+.challenge-container .challenge-img-01 { 
+    content: url('img/challenge_1_1024.jpg');}
+
+.challenge-container .challenge-img-02 { 
+    content: url('img/challenge_2_1024.jpg');}
+
+.challenge-container .challenge-img-03 { 
+    content: url('img/challenge_3_1024.jpg');}
+
+
+
+/* News 섹션 그리드 (4열 구성) */
+
+.news-section {
+    width: 100%;}
+
+.news-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); }
+
+.news-item:nth-child(n+7) {
+        display: none; }
+
+
+        
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+
+/* Challenge 섹션 그리드 */
+.challenge-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center; }
+
+
+.challenge-container .challenge-main { 
+    width: 100%; 
+    box-sizing: border-box;
+    text-align: center; }
+
+.challenge-container .challenge-side { 
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    width: 100%; }
+
+.side-item {
+    width: 100%; }
+
+.challenge-container .challenge-img-01 { 
+    content: url('img/challenge_1_768.jpg');}
+
+.challenge-container .challenge-img-02 { 
+    content: url('img/challenge_2_768.jpg');}
+
+.challenge-container .challenge-img-03 { 
+    content: url('img/challenge_3_768.jpg');}
+
+
+
+/* News 섹션 그리드 (4열 구성) */
+
+.news-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); }
+
+
+
+        
+}

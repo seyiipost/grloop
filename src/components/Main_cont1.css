@@ -1,0 +1,400 @@
+/* 컨테이너 */
+
+#container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+/* 슬로건 */
+.slogan {
+  text-align: center;
+  margin-top: 150px;
+  margin-bottom: 100px;
+}
+
+/* 섹션 1 */
+.section-1 {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.section-1 h2 {
+  font-size: 60px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #96b5d1;
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-1 p {
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.8;
+  color: #333;
+  text-align: center;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 200px;
+  justify-items: center;
+}
+
+/* 카드 박스 */
+.card {
+  width: 350px;
+  height: 450px;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* 배경 이미지 */
+.card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+  z-index: 1;
+  transition: filter 0.35s ease, opacity 0.35s ease;
+}
+
+/* 공통 텍스트 기본값 */
+.card span,
+.card p {
+  position: relative;
+  z-index: 3;
+  display: block;
+  margin: 0;
+  width: auto;
+  text-align: center;
+}
+
+/* 1) 기본 상태*/
+.card span {
+  font-size: 23px;
+  font-weight: 700;
+  color: #ffffff;
+  opacity: 1;
+  transition: opacity 0.35s ease;
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* TO RETURN만 다르게 */
+.card .to-r {
+  color: #4f87b9;
+}
+
+/* 기본 숨김 */
+.card p {
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: #002f44;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* 배경 */
+.card::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgb(255, 255, 255) 0%,
+    rgb(145, 196, 240) 40%,
+    rgb(255, 255, 255) 75%
+  );
+  opacity: 0;
+  filter: blur(100px);
+  transition: opacity 0.35s ease, filter 0.35s ease;
+  z-index: 2;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transition: 0.3s;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16), 0 0 80px rgba(150, 181, 209, 0.4);
+}
+
+.card:hover img {
+  filter: brightness(0.6);
+}
+
+.card:hover span {
+  opacity: 0;
+}
+
+.card:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card:hover::after {
+  opacity: 1;
+  filter: blur(40px);
+}
+
+/* design for next */
+.section-2 {
+  margin-top: 300px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-content {
+  width: 100%;
+  text-align: center;
+}
+
+.section-2 h2 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #96b5d1;
+  margin-bottom: 45px;
+  letter-spacing: -1px;
+}
+
+.section-2 p {
+  font-size: 23px;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.8;
+  margin-bottom: 45px;
+}
+
+.signature-loop {
+  font-size: 1.5rem;
+  color: #2c5364;
+  font-weight: 600;
+  margin-bottom: 80px;
+}
+
+.product-button {
+  background-color: #f2efed;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 40px;
+  font-size: 1rem;
+  color: #3f5d77;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-button:hover {
+  background-color: #96b5d1;
+  color: #ffffff;
+}
+
+.product-showcase {
+  background-color: #f2efed;
+  border-radius: 30px;
+  display: flex;
+  margin: 0 auto;
+  position: relative;
+  width: 900px;
+  height: 600px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-showcase img {
+  border-radius: 30px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-arrows button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  color: #fff;
+  font-size: 30px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.arrow-left {
+  left: 15px;
+}
+
+.arrow-right {
+  right: 15px;
+}
+
+.arrow-left:hover,
+.arrow-right:hover {
+  color: #96b5d1;
+}
+
+/* 슬라이드 인디케이터 */
+.carousel-indicators {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 3s ease-in-out;
+}
+
+.indicator.active {
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.indicator:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* 태블릿 이하 (1024px 이하)*/
+@media (max-width: 1024px) {
+  #container {
+    padding: 0 40px;
+  }
+
+  .slogan {
+    margin-top: 110px;
+    margin-bottom: 80px;
+  }
+
+  .slogan img {
+    width: 70%;
+  }
+
+  .card-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .card {
+    width: 300px;
+    height: 400px;
+  }
+
+  .product-showcase {
+    width: 700px;
+    height: 400px;
+  }
+
+  .carousel-arrows button {
+    font-size: 25px;
+  }
+
+  .arrow-left {
+    left: 12px;
+  }
+
+  .arrow-right {
+    right: 12px;
+  }
+
+  /* 인디케이터 크기 */
+  .carousel-indicators {
+    bottom: 15px;
+    gap: 8px;
+  }
+
+  .indicator {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+/*  모바일 이하 (768px 이하) */
+@media (max-width: 768px) {
+  #container {
+    padding: 0 24px;
+  }
+
+  .slogan {
+    margin-top: 80px;
+    margin-bottom: 60px;
+  }
+
+  .slogan img {
+    width: 80%;
+  }
+
+  .section-2 {
+    margin-top: 200px;
+  }
+
+  .product-showcase {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+  }
+
+  /* 화살표 크기 및 위치 조정 */
+  .carousel-arrows button {
+    font-size: 20px;
+  }
+
+  .arrow-left {
+    left: 10px;
+  }
+
+  .arrow-right {
+    right: 10px;
+  }
+
+  /* 인디케이터 크기 조정 */
+  .carousel-indicators {
+    bottom: 12px;
+    gap: 6px;
+  }
+
+  .indicator {
+    width: 8px;
+    height: 8px;
+    border-width: 1.5px;
+  }
+}

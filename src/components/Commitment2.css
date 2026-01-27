@@ -1,0 +1,500 @@
+/* 공통 섹션 스타일 */
+.esg-evaluation {
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-top: 300px;
+  margin-bottom: 218px;
+}
+
+.section-title {
+  font-size: 60px;
+  color: #96b5d1;
+  margin-bottom: 30px;
+}
+
+.section-sub {
+  font-size: 23px;
+  color: #333;
+  margin-bottom: 64px;
+}
+
+/* 1. 평가 결과 카드 */
+.esg-evaluation .eval-grid {
+  display: flex;
+  gap: 22.4px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.esg-evaluation .eval-card {
+  text-align: left;
+  width: 280px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* 은은한 그림자 */
+  transition: transform 0.3s ease;
+  padding-left: 23px;
+  padding-top: 47px;
+  transition: all 0.3s ease;
+}
+
+.esg-evaluation .eval-card:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.esg-evaluation .eval-card .logo {
+  height: 32px;
+  margin-bottom: 20px;
+}
+
+.esg-evaluation .eval-card .eval-badge img {
+  width: 97px;
+  margin-left: 124px;
+  margin-bottom: 50px;
+}
+
+.esg-evaluation .eval-card h3 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #333;
+  line-height: 1.56;
+}
+
+.esg-evaluation .eval-card p {
+  font-size: 20px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+/* 2. 주요지표 카드 */
+
+.esg-indicators {
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.esg-indicators .indicator-grid {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 75px;
+}
+
+.esg-indicators .ind-card {
+  width: 215px;
+  height: 370px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.13);
+  text-align: left;
+  position: relative;
+  padding-left: 16.7px;
+  padding-top: 25px;
+  transition: all 0.3s ease;
+}
+
+.esg-indicators .ind-card:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.esg-indicators .ind-card img {
+  margin-right: 7px;
+}
+
+.esg-indicators .ind-card span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+}
+
+.esg-indicators .ind-card h3 {
+  font-size: 23px;
+  font-weight: 600;
+  margin-top: 14.09px;
+  color: #333;
+}
+
+.esg-indicators .ind-card .value {
+  font-size: 23px;
+  font-weight: 600;
+  margin-bottom: 3px;
+  color: #333;
+}
+
+.esg-indicators .ind-card .sub-val {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 48.57px;
+}
+
+.esg-indicators .ind-card .ind-icon {
+  width: 90px;
+}
+
+.esg-indicators .ind-card .icon {
+  width: 100%;
+  margin-left: 88.3px;
+}
+
+.esg-indicators .ind-card .icon.icon1 {
+  margin-top: 20px;
+}
+
+.esg-indicators .ind-card .icon.icon3 {
+  margin-top: 20px;
+}
+
+.esg-indicators .tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+/* 3. 보고서 섹션 */
+.esg-reports {
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-top: 196px;
+  margin-bottom: 180px;
+}
+
+.esg-reports .report-main-card {
+  position: relative;
+  width: 1168px;
+  margin: 0 auto 30px;
+  padding: 60px;
+  background-image: url(/img/esg_report.png);
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  text-align: left;
+  box-sizing: border-box;
+  min-height: 280px;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.13);
+  margin-top: 115px;
+}
+
+.esg-reports .report-text {
+  color: #fff;
+}
+
+.esg-reports .report-text .brand {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.esg-reports .report-text h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.esg-reports .report-text .text {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* 버튼들을 오른쪽 아래로 보내기 */
+.esg-reports .report-btns {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 5px;
+}
+
+.esg-reports .report-btns button {
+  background: #deebfc;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.esg-reports .sub-text {
+  width: 1123px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 auto;
+  text-align: left;
+  margin-bottom: 57px;
+}
+
+.esg-reports .policy-grid {
+  display: flex;
+  justify-content: center;
+  gap: 44px;
+}
+
+.esg-reports .policy-item {
+  width: 566px;
+  background: #fff;
+  border: 1px solid #96b5d1;
+  border-radius: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 53px 54px 50px 54px;
+  white-space: nowrap;
+}
+
+.esg-reports .policy-item img {
+  height: 80px;
+}
+
+.esg-reports .policy-text {
+  padding-right: 54px;
+}
+
+.esg-reports .policy-item h4 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #333;
+  text-align: right;
+  margin-bottom: 19px;
+}
+
+.esg-reports .policy-item p {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  text-align: right;
+}
+
+/* 반응형 css 1024 ver */
+
+@media (max-width: 1024px) {
+  .esg-evaluation {
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 290px;
+  }
+
+  .esg-evaluation .eval-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 77.4px;
+    max-width: 600px;
+    margin: 60px auto 161px;
+  }
+
+  .esg-evaluation .eval-card {
+    padding: 40px 20px 20px 30px;
+  }
+
+  /* 2. 주요지표 카드 */
+
+  .esg-indicators {
+    padding-bottom: 160px;
+  }
+
+  .esg-indicators .indicator-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 24px;
+    max-width: 800px;
+    margin: 50px auto;
+  }
+
+  .esg-indicators .ind-card {
+    grid-column: span 2;
+    width: 240px;
+    height: 380px;
+    padding: 30px 18px;
+  }
+
+  .esg-indicators .ind-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .esg-indicators .ind-card:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
+
+  /* 4. 뱃지/아이콘 위치 조정 */
+  .esg-indicators .ind-card .icon {
+    margin-left: auto;
+    margin-right: 0;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 0;
+  }
+
+  .esg-indicators .ind-card .icon.icon1 {
+    margin-top: 60px;
+  }
+
+  .esg-indicators .ind-card .icon.icon3 {
+    margin-top: 80px;
+  }
+
+  /* 3. 보고서 섹션 */
+  .esg-reports {
+    max-width: 95%;
+  }
+
+  .esg-reports .report-main-card {
+    width: 95%;
+    padding: 30px 40px 50px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 410px;
+  }
+
+  .esg-reports .sub-text {
+    width: 90%;
+  }
+
+  .esg-reports .policy-item {
+    width: 100% !important;
+    height: 184px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  .esg-reports .policy-grid {
+    width: 100%;
+    margin-bottom: 200px;
+  }
+
+  .esg-reports .policy-grid a {
+    display: block;
+    flex: 1;
+  }
+
+  .esg-reports .policy-grid .policy-text .esg-reports .policy-item img {
+    height: 80px;
+    width: auto;
+    padding-right: 0;
+    margin-right: 15px;
+  }
+}
+
+/* 반응형 css 768 ver */
+
+@media (max-width: 768px) {
+  .esg-evaluation .eval-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 350px;
+  }
+
+  .esg-evaluation .eval-card {
+    width: 80%;
+    padding: 40px 23px;
+    height: 381px;
+    width: 260px;
+  }
+
+  .esg-evaluation .eval-card h3 {
+    font-size: 22px;
+  }
+
+  /* 2. 주요지표 카드 */
+
+  .esg-indicators .indicator-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    max-width: 98%;
+    margin: 50px auto;
+  }
+
+  .esg-indicators .ind-card {
+    grid-column: span 2;
+    width: 95%;
+    padding: 30px 10px;
+  }
+
+  .esg-indicators .ind-card:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+  .esg-indicators .ind-card:nth-child(5) {
+    grid-column: 4 / span 2;
+  }
+
+  /* 4. 뱃지/아이콘 위치 조정 */
+  .esg-indicators .ind-card .icon {
+    margin-left: auto;
+    margin-right: 0;
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+
+  /* 3. 보고서 섹션 */
+  .esg-reports {
+    max-width: 95%;
+  }
+
+  .esg-reports .report-main-card {
+    width: 95%;
+    padding: 30px 40px 50px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 410px;
+  }
+
+  .esg-reports .sub-text {
+    width: 90%;
+  }
+
+  .esg-reports .policy-item {
+    width: 100% !important;
+    height: 184px;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    white-space: normal;
+  }
+
+  .esg-reports .policy-grid {
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 200px;
+  }
+
+  .esg-reports .policy-grid a {
+    display: block;
+    flex: 1;
+    text-decoration: none;
+  }
+
+  .esg-reports .policy-item img {
+    height: 80px;
+    width: auto;
+    padding-right: 0;
+    margin-right: 15px;
+  }
+}

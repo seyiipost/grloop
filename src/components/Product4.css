@@ -1,0 +1,251 @@
+.Product4 {
+    width: 100%;
+}
+.Product4 .center {
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 180px;
+    padding-bottom: 267px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pickup_ment {
+    display: flex;
+    width: 715px;
+    justify-content: space-between;
+}
+/* --------------------------------- */
+.route_set {
+    display: flex;
+    height: 2317px;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    margin-top: 192px;
+    margin-bottom: 60px;
+    width: 100%;
+}
+.route_left {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.route_right {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-right: 590px;
+}
+.route_left .route_bar {
+    height: 143px;
+    width: 13px;
+    margin-left: 40px;
+    margin-right: 30px;
+    background-color: #96B5D1;
+}
+.route_right .route_bar {
+    height: 143px;
+    width: 13px;
+    margin-left: 30px;
+    margin-right: 40px;
+    background-color: #96B5D1;
+}
+.route_title {
+    font-weight: 700;
+    font-size: 23px;
+    color: #96B5D1;
+    margin-bottom: 23px;
+}
+.route_text {
+    font-weight: 400;
+    font-size: 20px;
+}
+.route_2 .coment {
+    font-weight: 400;
+    font-size: 20px;
+    color: #96B5D1;
+    margin-top: 19px;
+}
+/* -------------------------------------- */
+.route_1 img {
+    width: 79px; height: 144px;
+}
+.route_2 img {
+    width: 126px; height: 138px;
+}
+.route_3 img {
+    width: 168px; height: 106px;
+}
+.route_4 img {
+    width: 133px; height: 155px;
+}
+.route_5 img {
+    width: 156px; height: 115px;
+}
+.route_6 img {
+    width: 120px; height: 163px;
+}
+/* --------------------------------------- */
+.route_right .route_title {
+    text-align: right;
+}
+.route_right .route_text {
+    text-align: right;
+}
+/* ---------------------------------------- */
+.long_line {
+   width: 2px;
+   height: 2317px; 
+   background-color: #89939A;
+   position: absolute;
+   left: 50%;
+   top: 0px;
+   transform: translateX(-50%);
+}
+.route_dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #89939A;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+/* -------------------------------------------- */
+.route_1 {
+    margin-left: 303px;
+}
+.route_2 {
+    margin-right: -77px;
+    margin-top: 174px;
+}
+.route_3 {
+    margin-left: 173px;
+    margin-top: 144px;
+}
+.route_4 {
+    margin-right: 213px;
+    margin-top: 144px;
+}
+.route_5 {
+    margin-left: 216px;
+    margin-top: 180px;
+}
+.route_6 {
+    margin-right: 232px;
+    margin-top: 210px;
+}
+/* ----------------------------------- */
+.route_button {
+    width: 292px;
+    height: 91px;
+    border-radius: 50px;
+    background-color: #96B5D1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.route_button p {
+    color: #fff;
+    font-weight: 700;
+    font-size: 23px;
+    text-align: center;
+}
+/* -------------------- */
+.Product4 .route_right_Tab {
+    display: none;
+}
+/* ----------------------------------------- */
+@media screen and (max-width:  1024px) {
+    .Product4 .route_right {
+    display: none;
+    }
+    .Product4 .route_right_Tab {
+        display: flex;
+
+    }
+    .route_right_Tab .route_bar {
+    height: 143px;
+    width: 13px;
+    margin-left: 30px;
+    margin-right: 40px;
+    background-color: #96B5D1;
+    }
+    .route_1 {
+        margin-left: -127px;
+    }
+    .route_2 {
+        margin-left: -286px;
+    }
+    .route_3 {
+        margin-left: -258px;
+    }
+    .route_4 {
+        margin-right: 198px;
+    }
+    .route_5 {
+        margin-left: -217px;
+    }
+    .route_6 {
+        margin-left: 56px;
+    }
+    .long_line {
+        left: 288px;
+    }
+    .route_dot {
+        left: 288px;
+    }
+    .long_line {
+        display: none;
+    }
+    .route_dot {
+        display: none;
+    }
+}
+
+@media screen and (max-width:  768px) {
+    .route_set .long_line {
+        left: 210px;
+        min-width: 600px;
+    }
+    .route_set .route_1 {
+        margin-left: -25px;
+        min-width: 600px;
+    }
+    .route_set .route_2 {
+        margin-left: -184px;
+    }
+    .route_set .route_3 {
+        margin-left: -143px;
+        min-width: 591px;
+    }
+    .route_set .route_3 img {
+        width: 155px;
+        height: 98px;
+    }
+    .route_set .route_4 {
+        margin-right: 95px;
+        min-width: 561px;
+    }
+    .route_set .route_5 {
+        margin-left: -115px;
+        min-width: 618px;
+    }
+    .route_set .route_6 {
+        margin-left: 147px;
+        min-width: 600px;
+
+    }
+    .route_dot {
+        left: 210px;
+    }
+    .long_line {
+        display: none;
+    }
+    .route_dot {
+        display: none;
+    }
+}

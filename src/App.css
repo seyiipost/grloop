@@ -1,0 +1,122 @@
+/* 헤더(공통) */
+.header {
+  width: 100%;
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+.header .center {
+  width: 1440px;
+  height: 200px;
+  margin: 0 auto;
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fff;
+}
+.logo_menu {
+  display: flex;
+}
+.header .logo {
+  width: 180px;
+  height: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.gnb {
+  width: 910px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.gnb .gnb1 {
+  margin-right: 60px;
+}
+.gnb .gnb2 {
+  margin-right: 190px;
+}
+.gnb .gnb3 {
+  margin-left: 190px;
+}
+.gnb .gnb4 {
+  margin-left: 60px;
+}
+
+.gnb li:hover {
+  color: #96b5d1;
+}
+/* -------------------- */
+.hamburger {
+  display: none;
+}
+/* ---햄버거 메뉴--- */
+.m-gnb {
+  position: fixed;
+  z-index: 99999;
+  right: -100%;
+  top: 0;
+  background-color: #deebfc;
+  height: 100%;
+  /* 메뉴가 부드럽게 슬라이드되도록 transition 추가 */
+  transition: right 0.5s ease-in-out;
+}
+.m-gnb .cancle {
+  position: relative;
+  top: 15px;
+  left: 370px;
+}
+.m-gnb .cancle img {
+  width: 25px;
+  height: 25px;
+  color: #333;
+}
+.m-gnb .ham-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  padding: 30px;
+  padding-right: 70px;
+}
+/* 햄버거 메뉴 상세 펼치기 */
+.m-gnb .ham-menu .ham_bar {
+  width: 308px;
+  height: 0.5px;
+  background-color: #333;
+}
+.m-gnb .ham-menu li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.m-gnb .ham-menu li:hover {
+  color: #96b5d1;
+}
+
+@media screen and (max-width: 1024px) {
+  .header {
+    width: 100%;
+  }
+  .gnb {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+    margin-right: 60px;
+    width: 40px;
+    margin-bottom: 22px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hamburger {
+    margin-right: 20px;
+  }
+}

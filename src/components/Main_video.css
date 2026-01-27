@@ -1,0 +1,31 @@
+.Video-section {
+  width: 100%;
+  height: 1000px;
+  position: relative;
+  background-color: #a6d7ff48;
+  overflow: hidden;
+}
+
+/* 영상 설정 */
+.Video-section .vid-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+  .Video-section {
+    height: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Video-section {
+    height: 500px;
+  }
+}

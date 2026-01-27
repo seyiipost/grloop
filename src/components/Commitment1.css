@@ -1,0 +1,726 @@
+/* Cont1 영역 CSS */
+
+.esg-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 177px;
+}
+
+/* 공통 타이틀 스타일 */
+
+.sub-title {
+  font-size: 24px;
+  color: #96b5d1;
+  margin-bottom: 6px;
+  font-weight: 300;
+}
+
+.main-title {
+  font-size: 60px;
+  color: #96b5d1;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.desc {
+  font-size: 23px;
+  color: #333333;
+  font-weight: 700;
+}
+
+.section-title {
+  color: #96b5d1;
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.section-desc {
+  font-size: 23px;
+  color: #333333;
+  font-weight: 700;
+}
+
+/* 화살표 공통 레이아웃 */
+
+.esg-container .arrow {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  z-index: 5;
+}
+
+/* 1번 화살표 */
+.esg-container .arrow-1 {
+  top: 40%;
+  right: 15%;
+  transform: rotate(120deg);
+}
+
+/* 2번 화살표 */
+.esg-container .arrow-2 {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) rotate(220deg);
+}
+
+/* 3번 화살표 */
+.esg-container .arrow-3 {
+  top: 38%;
+  left: 15%;
+  transform: rotate(-20deg);
+}
+
+/* Green Loop 원형 레이아웃 */
+.esg-container .loop-visual {
+  position: relative;
+  width: 600px;
+  height: 458px;
+  margin: 58px auto 201px auto;
+}
+
+/* 개별 원 공통 스타일 */
+.esg-container .circle {
+  position: absolute;
+  border-radius: 50%;
+  background: #96b5d1;
+  width: 170.84px;
+  height: 170.84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.esg-container .circle p {
+  color: #fff;
+  font-weight: 400;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.esg-container .circle img {
+  width: 60px;
+  height: auto;
+}
+
+/* 중앙 텍스트 위치 */
+.esg-container .loop-center {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%) !important;
+  text-align: center;
+  color: #333;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  z-index: 10;
+  white-space: nowrap;
+}
+
+/* 1번: 상단 중앙 */
+.esg-container .circle.item-1 {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 2번: 하단 왼쪽 */
+.esg-container .circle.item-2 {
+  bottom: 0;
+  left: 0;
+}
+
+/* 3번: 하단 오른쪽 */
+.esg-container .circle.item-3 {
+  bottom: 0;
+  right: 0;
+}
+
+/* Environment 리스트 스타일 */
+
+.environment .content-row {
+  margin: 0 auto;
+  width: 1086px;
+}
+
+.environment .contentrow_01 {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  margin-top: 107px;
+  margin-bottom: 66px;
+}
+
+.environment .contentrow_02 {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  margin-top: 107px;
+  margin-bottom: 66px;
+}
+
+.environment .contentrow_03 {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  margin-top: 107px;
+  margin-bottom: 299px;
+}
+
+.environment .img-box {
+  width: 326px;
+  border-radius: 13px;
+  flex-shrink: 0;
+  margin-right: 57px;
+}
+
+.environment .text-box h3 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #96b5d1;
+  margin-bottom: 2px;
+}
+
+.environment .text-box h4 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 54px;
+}
+
+/* Social 섹션 커스텀 */
+
+.social .social-section {
+  padding: 100px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.social .social-flex-container {
+  display: flex;
+  max-width: 1440px;
+  margin: 127px auto;
+  gap: 19px;
+  height: 529px;
+  margin-bottom: 339px;
+}
+
+.social .social-flex-container .social-row {
+  display: flex;
+  gap: 19px;
+}
+
+.social .social-row .social-item {
+  flex: 1;
+  position: relative;
+  border-radius: 30px;
+  background-color: #96b5d1;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  cursor: pointer;
+  display: flex;
+  align-items: flex-start;
+  padding: 40px;
+  text-align: left;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.social .social-item .item-title {
+  line-height: 1.4;
+  color: #fff;
+}
+
+/* 마우스 오버 시 확장 */
+.social .social-item:hover {
+  flex: 2; /* 다른 박스보다 넓어짐 */
+}
+
+/* 이미지 배경 스타일 */
+
+/* 기본 상태: 솔리드 박스 */
+.social .social-item.bg-image {
+  position: relative;
+  background-color: #96b5d1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* 마우스 오버 시: 배경 이미지 나타남 */
+.social .social-item.bg-image.item-1:hover {
+  flex: 2;
+  background-image: url(/img/social_01.jpg) !important;
+}
+
+.social .social-item.bg-image.item-2:hover {
+  flex: 2;
+  background-image: url(/img/social_02.jpg) !important;
+}
+
+.social .social-item.bg-image.item-3:hover {
+  flex: 2;
+  background-image: url(/img/social_03.jpg) !important;
+}
+
+.social .social-item.bg-image.item-4:hover {
+  flex: 2;
+  background-image: url(/img/social_04.jpg) !important;
+}
+
+/* 텍스트 줄바꿈 문제 해결: 호버 시 글자가 박스를 넘지 않게 처리 */
+.social .social-item.bg-image:hover .item-title {
+  white-space: normal;
+}
+
+/* 검정 오버레이 (이미지 위에 덮이는 막) */
+.social .social-item.bg-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);
+  z-index: 1;
+  transition: background 0.4s ease;
+  pointer-events: none;
+}
+
+.social .social-item.bg-image:hover::before {
+  background: rgba(0, 0, 0, 0.4); /* 이미지 보일 때 같이 어두워짐 */
+}
+
+/* 텍스트가 가려지지 않게 처리 */
+.social .social-item.bg-image .content-box {
+  position: relative;
+  z-index: 2;
+}
+
+/* 글자 레이어 순서 유지 */
+.social .social-item.bg-image .content-box {
+  position: relative;
+  z-index: 2;
+}
+
+.social .content-box {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.social .item-title {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  white-space: nowrap; /* 좁을 때 줄바꿈 방지 */
+}
+
+/* 상세 텍스트 초기 상태 */
+.social .detail-text {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin-top: 269px;
+  color: #fff !important;
+}
+
+/* 마우스 오버 시 상세 텍스트 나타남 */
+.social .social-item:hover .detail-text {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+.social .arrow-icon {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  font-size: 30px;
+  z-index: 2;
+}
+
+/* Governance 영역 */
+
+.governance .section-desc {
+  margin-bottom: 102px;
+  text-align: center;
+  width: 100%;
+}
+
+.governance .grid-layout {
+  margin-left: 182px;
+  width: 1076px;
+}
+
+.governance .grid-layout .text-box {
+  margin-left: 44px;
+}
+
+.governance .grid-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 79px;
+}
+
+.governance .img-box {
+  border-radius: 13px;
+}
+
+.governance h3 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #96b5d1;
+  margin-bottom: 20px; /* 70px에서 20px로 줄임 */
+  text-align: left;
+}
+
+.governance .title-line {
+  width: 386px;
+  height: 1px;
+  background-color: #333;
+  margin-bottom: 40px;
+}
+
+.governance p {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  text-align: left;
+  width: 722px;
+}
+
+.governance .grid-item-right .text-box {
+  margin-right: 44px;
+}
+
+.governance .grid-item-right h3 {
+  text-align: right;
+}
+
+.governance .grid-item-right p {
+  text-align: right;
+}
+
+.governance .grid-item-right .title-line {
+  margin-left: auto;
+}
+
+/* Cont2 영역 CSS */
+
+/* 반응형 1024px ver */
+
+@media (max-width: 1024px) {
+  /* Environment 리스트 스타일 */
+
+  .environment .img-box {
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .environment img {
+    border-radius: 13px;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .environment .content-row {
+    margin: 0 auto;
+    width: 90%;
+  }
+
+  .environment .contentrow_01 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_01 .img-box img {
+    content: url('img/environment_01_1024.jpg');
+  }
+
+  .environment .contentrow_01 .text-box {
+    width: 702px;
+    margin: 0 auto;
+  }
+
+  .environment .contentrow_02 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_02 .img-box img {
+    content: url('img/environment_02_1024.jpg');
+  }
+
+  .environment .contentrow_02 .text-box {
+    width: 702px;
+    margin: 0 auto;
+  }
+
+  .environment .contentrow_03 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_03 .img-box img {
+    content: url('img/environment_03_1024.jpg');
+  }
+
+  .environment .contentrow_03 .text-box {
+    width: 702px;
+    margin: 0 auto;
+    margin-bottom: 170px;
+  }
+
+  .environment .text-box h3 {
+    margin-top: 54.75px;
+  }
+
+  .environment .text-box h4 {
+    margin-top: 10px;
+  }
+
+  /* Social 영역 */
+
+  .social .social-flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 60px auto;
+    padding-bottom: 1200px;
+  }
+
+  .social .social-row {
+    display: flex;
+    gap: 27px;
+    width: 100%;
+  }
+
+  .social .social-item {
+    flex: 0 0 calc(50% - 7.5px);
+    height: 500px;
+    transition: all 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .social .social-item:hover {
+    flex: 0 0 calc(65% - 7.5px);
+  }
+
+  .social .social-row:hover .social-item:not(:hover) {
+    flex: 0 0 calc(35% - 7.5px);
+  }
+
+  .social .social-item.bg-image.item-1:hover {
+    flex: 2;
+    background-image: url(/img/social_01_1024.jpg) !important;
+  }
+
+  .social .social-item.bg-image.item-2:hover {
+    flex: 2;
+    background-image: url(/img/social_02_1024.jpg) !important;
+  }
+
+  .social .social-item.bg-image.item-3:hover {
+    flex: 2;
+    background-image: url(/img/social_03_1024.jpg) !important;
+  }
+
+  .social .social-item.bg-image.item-4:hover {
+    flex: 2;
+    background-image: url(/img/social_04_1024.jpg) !important;
+  }
+
+  .social .detail-text {
+    margin-top: 180px;
+  }
+
+  /* Governance 영역 */
+
+  .governance {
+    margin: 0 auto;
+    width: 90%;
+  }
+
+  .governance .grid-layout {
+    margin: 0 auto;
+    width: 90%;
+  }
+
+  .governance .grid-layout .text-box {
+    margin-left: 5%;
+  }
+
+  .governance p {
+    width: 500px;
+  }
+
+  .governance .img-box img {
+    border-radius: 13px;
+  }
+
+  .governance .grid-item-right .text-box {
+    margin-right: 5%;
+  }
+
+  .governance .grid-item-right h3 {
+    text-align: right;
+  }
+
+  .governance .grid-item-right p {
+    text-align: right;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Environment 리스트 스타일 */
+
+  .environment .content-row {
+    margin: 0 auto;
+    width: 95%;
+  }
+
+  .environment .contentrow_01 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_01 img {
+    content: url('img/environment_01_1024.jpg');
+  }
+
+  .environment .contentrow_01 .text-box {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .environment .contentrow_02 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_02 img {
+    content: url('img/environment_02_1024.jpg');
+  }
+
+  .environment .contentrow_02 .text-box {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .environment .contentrow_03 {
+    display: block;
+    text-align: center;
+  }
+
+  .environment .contentrow_03 img {
+    content: url('img/environment_03_1024.jpg');
+  }
+
+  .environment .contentrow_03 .text-box {
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 170px;
+  }
+
+  .environment .img-box img {
+    width: 95%;
+  }
+
+  .environment .text-box h3 {
+    margin-top: 54.75px;
+  }
+
+  .environment .text-box h4 {
+    margin-top: 10px;
+  }
+
+  /* Social 영역 */
+
+  .social .social-row {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    height: 244px;
+  }
+
+  .social .social-item {
+    flex: 0 0 auto !important;
+    width: 95% !important;
+    height: 233px;
+    padding: 0 40px;
+  }
+
+  .social .content-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95%;
+    margin: 0;
+  }
+
+  .social .content-box .detail-text {
+    text-align: right;
+  }
+
+  .social .social-item.item-3 {
+    margin-top: 230px;
+  }
+
+  .social .arrow-icon {
+    display: none;
+  }
+
+  .social .detail-text {
+    margin-top: 0px;
+    height: 95%;
+  }
+
+  /* Governance 영역 */
+
+  .governance {
+    margin: 0 auto;
+    width: 95%;
+  }
+
+  .governance .grid-layout {
+    margin: 0 auto;
+    width: 95%;
+  }
+
+  .governance .grid-layout .text-box {
+    margin-left: 3%;
+  }
+
+  .governance .title-line {
+    width: 95%;
+  }
+
+  .governance p {
+    width: 95%;
+  }
+
+  .governance .grid-item-right .text-box {
+    margin-right: 3%;
+  }
+
+  .governance .grid-item-right h3 {
+    text-align: right;
+  }
+
+  .governance .grid-item-right p {
+    text-align: right;
+  }
+}

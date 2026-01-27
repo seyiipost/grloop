@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 109.74 109.74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #555;
+        font-family: NotoSansKR-Regular, 'Noto Sans KR';
+        font-size: 8px;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+
+      .cls-4 {
+        font-family: NotoSansKR-Bold, 'Noto Sans KR';
+        font-size: 34.59px;
+        font-weight: 700;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #04483d;
+      }
+
+      .cls-5 {
+        font-family: NotoSansKR-SemiBold, 'Noto Sans KR';
+        font-size: 10px;
+        font-weight: 600;
+      }
+
+      .cls-6 {
+        fill: #17c679;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="54.87" x2="109.74" y2="54.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c4e6b3"/>
+      <stop offset="1" stop-color="#8ae469"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="23.07" y1="36.76" x2="56.94" y2="36.76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#effad1"/>
+      <stop offset="1" stop-color="#8ae469"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <circle class="cls-3" cx="54.87" cy="54.87" r="51.37"/>
+    <path class="cls-2" d="M25.15,54.86c-1.01,0-1.88-.76-1.99-1.79-.06-.55-1.29-13.48,7.18-23.22.4-.46,9.94-11.19,24.6-11.19,1.1,0,2,.9,2,2s-.9,2-2,2c-12.8,0-21.5,9.72-21.58,9.82-7.3,8.4-6.23,20.06-6.21,20.18.11,1.1-.69,2.08-1.79,2.19-.07,0-.14,0-.21,0Z"/>
+    <path class="cls-6" d="M79.39,29.85c-.4-.46-9.94-11.18-24.59-11.18-.1,0-.2.02-.29.03v3.94c.1.01.19.03.29.03,12.8,0,21.5,9.72,21.55,9.79,7.38,8.78,6.26,20.04,6.24,20.19-.12,1.1.67,2.08,1.76,2.21.08,0,.15.01.23.01,1,0,1.87-.75,1.98-1.78.06-.53,1.37-13.07-7.18-23.24Z"/>
+    <text class="cls-4" transform="translate(43.42 59.73)"><tspan x="0" y="0">A</tspan></text>
+    <text class="cls-1" transform="translate(40 70.38)"><tspan x="0" y="0">ESG평가</tspan></text>
+    <text class="cls-5" transform="translate(26.22 82.59)"><tspan x="0" y="0">2년 연속 획득</tspan></text>
+  </g>
+</svg>

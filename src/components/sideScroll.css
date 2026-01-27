@@ -1,0 +1,84 @@
+/* 1. 메뉴 전체를 담는 통 */
+.side-nav {
+  position: fixed;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%); /* 화면 세로 중앙 정렬 */
+  display: flex;
+  flex-direction: column;
+  gap: 35px; /* 메뉴 사이 간격 */
+  align-items: flex-end; /* 오른쪽 끝으로 붙임 */
+  z-index: 1000;
+}
+
+/* 2. 각 메뉴 아이템 (기본: 작은 원) */
+.nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 19px; /* 높이 고정 */
+  width: 19px; /* 기본은 원형을 위해 가로세로 동일 */
+  background-color: #fff; /* 비활성 색상 */
+  border-radius: 30px; /* 둥글게 */
+  border: 1px solid #96b5d1;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* 길어지는 
+  애니메이션 */
+  overflow: hidden; /* 영역 밖 텍스트 숨김 */
+  cursor: pointer;
+  white-space: nowrap; /* 텍스트 줄바꿈 방지 */
+}
+
+/* 3. 메뉴 안의 텍스트 */
+.nav-text {
+  opacity: 0; /* 평소엔 투명 */
+  font-size: 15px;
+  font-weight: bold;
+  pointer-events: none; /* 글자 클릭 방지 */
+}
+
+/* 4. 활성화 상태 (Active) - 여기가 핵심! */
+.nav-item.active {
+  width: 140px; /* 텍스트가 보일 수 있게 길어짐 */
+  height: 41px;
+  border: 1px solid #96b5d1;
+  background-color: #fff; /* 활성 색상 (검정) */
+}
+
+.nav-item.active .nav-text {
+  opacity: 1; /* 텍스트 나타남 */
+  color: #96b5d1; /* 글자색 반전 */
+}
+
+/* 5. (선택) 동그라미 점의 형태를 더 강조하고 싶을 때 */
+.circle-dot {
+  min-width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.nav-item.top-btn {
+  margin-top: 20px; /* 기존 메뉴들과 거리 두기 */
+  background-color: #555; /* 색상을 조금 다르게 해서 구분 */
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #96b5d1;
+  border: 1px solid #fff;
+  opacity: 1;
+}
+
+.nav-item.top-btn:hover {
+  background-color: #fff;
+  color: #555;
+  border: 1px solid #555;
+}
+
+/* 원 안의 화살표 중앙 정렬 */
+.top-btn .circle-dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}

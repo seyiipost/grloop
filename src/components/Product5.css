@@ -1,0 +1,235 @@
+.Product5 {
+    width: 100%;
+}
+.Product5 .center {
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 180px;
+    padding-bottom: 267px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* --------------------------------- */
+.mush_pickup1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.mush_pickup1 .mush_title {
+    color: #4F87B9;
+    font-weight: 700;
+    font-size: 60px;
+    text-align: center;
+}
+.mush_pickup1 .mush_subtitle {
+    color: #333;
+    font-weight: 700;
+    font-size: 23px;
+    text-align: center;
+    margin-top: 89px;
+}
+.mush_pickup1 span {
+    color: #96B5D1;
+}
+.mush_pickup1 .mush_boxes {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+    margin-top: 37px;
+    align-items: center;
+}
+.mush_pickup1 .mush_box {
+    width: 616px; height: 189px;
+    border-radius: 29px;
+    background-color: #fff;
+    border: 2px solid #96B5D1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mush_pickup1 .mush_box img {
+    width: 100px; height: 106px;
+    margin-right: 27px;
+}
+.mush_pickup1 .mush_box_right {
+    display: flex;
+    flex-direction: column;
+}
+.mush_pickup1 .mush_box_title {
+    color: #96B5D1;
+    font-size: 23px;
+    font-weight: 400;
+}
+.mush_pickup1 .mush_box_title span {
+    font-weight: 700;
+}
+.mush_pickup1 .mush_box_text {
+    margin-top: 11px;
+    color: #333;
+    font-size: 20px;
+    font-weight: 400;
+}
+.mush_pickup1 .mush_box_text span {
+    font-weight: 600;
+}
+/* --------------------------------------- */
+.mush_pickup2 {
+    margin-top: 334px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mush_set {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mush_pickup2 .mush_title {
+    color: #4F87B9;
+    font-weight: 700;
+    font-size: 60px;
+    text-align: center;
+}
+.mush_pickup2 .mush_subtitle {
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 70px;
+}
+.mush_box_gray {
+    width: 888px; height: 425px;
+    border-radius: 283.5px;
+    background-color: #F2EFED;
+    margin-top: 47px;
+    display: flex;
+    text-align: center;
+    position: relative;
+}
+.mush_pickup2 .mush_box_gray .mush_left {
+    position: absolute;
+    top: 98px;
+    left: 135px;
+}
+.mush_left img {
+    width: 134px;
+    height: 143px;
+    margin-bottom: 40px;
+}
+.mush_left p {
+    font-size: 20px;
+    font-weight: 400;
+    width: 187px;
+}
+.mush_left span {
+    font-weight: 500;
+}
+.mush_right {
+    position: absolute;
+    top: 103px;
+    right: 108px;
+}
+.mush_right img {
+    width: 134px;
+    height: 143px;
+    margin-bottom: 40px;
+}
+.mush_right p {
+    font-size: 20px;
+    font-weight: 400;
+    width: 233px;
+}
+.mush_right span {
+    font-weight: 500;
+}
+.mush_box_gray .arrow {
+    width: 165px;
+    height: 34px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.set2 {
+    margin-top: 185px;
+}
+.set2 .mush_left {
+    position: absolute;
+    left: 119px;
+    bottom: 84px;
+}
+.set2 .mush_left p {
+    width: 219px;
+}
+.set2 .mush_right {
+    position: absolute;
+    top: 89px;
+    right: 108px;
+}
+/* -------------------------------------- */
+.box_dis {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box_title {
+    font-size: 60px;
+    font-weight: 700;
+    color: #4F87B9;
+    margin-top: 149px;
+    margin-bottom: 82px;
+}
+.box_dis_sets {
+    display: flex;
+    width: 1044px;
+    justify-content: space-between;
+}
+.box_dis_set {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.box_dis_circle {
+    width: 236px;
+    height: 236px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F2EFED;
+}
+.box_dis_text {
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 31px;
+}
+.box_dis_text span {
+    font-weight: 500;
+}
+
+/* ---------------------------- */
+@media screen and (max-width:  1024px) {
+    .Product5 .center .box_dis_sets {
+        flex-direction: column;
+        gap: 102px;
+    }
+}
+
+@media screen and (max-width:  768px) {
+    .mush_box_gray {
+        width: 721px;
+    }
+    .mush_pickup2 .mush_box_gray .mush_left {
+        left: 84px;
+    }
+    .mush_pickup2 .mush_box_gray .mush_right {
+        right: 84px;
+    }
+    .mush_pickup2 .mush_box_gray .arrow {
+        width: 128px;
+        height: 23px;
+    }
+}

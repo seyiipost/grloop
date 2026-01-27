@@ -1,0 +1,286 @@
+.section-5 {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 30px;
+  padding-bottom: 50px;
+  background-image: url(/img/back1.svg);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 2000px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* 콘텐츠는 위쪽부터 쌓이게 */
+}
+.section-5 .JoinTheCircle {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.section-5 h2 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #96b5d1;
+  margin-bottom: 70px;
+  text-align: center;
+}
+
+.JoinTheCircle p {
+  font-size: 23px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.message span {
+  font-weight: 700;
+  color: #3f5d77;
+}
+
+/* Circle 일러스트*/
+
+.Circle-content {
+  margin-top: 100px;
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Circle-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Reward / Guide */
+
+.reward-banner {
+  text-align: left;
+  padding: 20px 40px;
+  width: 100%;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+.reward-text {
+  font-size: 23px;
+  margin-top: 85px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 60px;
+  text-align: center;
+  align-items: center;
+}
+
+.reward-text p {
+  margin: 0;
+  color: #002f44;
+  font-weight: 500;
+  font-size: 23px;
+}
+
+.reward-text span {
+  margin-right: 30px;
+  text-align: center;
+  color: #6b9bb5;
+}
+
+/* disposal guide */
+
+.Guide-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 135px;
+}
+
+.Guide-text p {
+  margin: 0;
+  padding: 0;
+  color: #002f44;
+  font-weight: 500;
+  font-size: 23px;
+}
+
+.Guide-text span {
+  margin-right: 30px;
+  text-align: center;
+  color: #6b9bb5;
+}
+
+/* 공통 버튼 스타일 */
+
+.reward-button {
+  width: 180px;
+  height: 50px;
+  background-color: #f2efed;
+  color: #3f5d77;
+  border: none;
+  padding: 0 2px;
+  border-radius: 40px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.reward-button:hover {
+  background-color: #e0e0e0;
+}
+
+/*Circle Bus*/
+
+.circle-bus {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+.circle-bus img {
+  width: 150px;
+  height: 94px;
+}
+
+.circle-bus p {
+  text-align: left;
+  margin-left: 36px;
+  color: #002f44;
+  font-size: 23px;
+  font-weight: 600;
+}
+.circle-bus span {
+  color: #6b9bb5;
+  font-weight: 700;
+}
+
+/* 수거 신청 버튼 */
+
+.CircleBus-button {
+  width: 180px;
+  height: 50px;
+  background-color: #fff;
+  border: 1px solid #96b5d1;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c5364;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  margin-top: 100px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.CircleBus-button:hover {
+  background-color: #96b5d1;
+  color: #fff;
+}
+
+/* 태블릿 이하 (1024px 이하) */
+@media (max-width: 1024px) {
+  .section-5 {
+    margin: 0 auto;
+  }
+
+  /* Circle 일러스트*/
+
+  .Circle-content {
+    max-width: 680px; /* PC보다 15~20% 감 */
+    margin-top: 80px;
+    padding: 0 50px;
+  }
+
+  .Circle-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Reward / Guide */
+
+  .reward-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .reward-text p {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .Guide-text p {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  /* disposal guide */
+
+  .Guide-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /*Circle Bus*/
+
+  .circle-bus {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    text-align: center;
+    align-items: center;
+  }
+  .circle-bus img {
+    width: 100px;
+    height: 82px;
+  }
+  .circle-bus p {
+    font-size: 20px;
+  }
+}
+
+/* Mobile (768px 이하) */
+@media (max-width: 768px) {
+  .Circle-content {
+    padding: 0 100px;
+  }
+
+  .news-section {
+    max-width: 100%;
+    gap: 24px;
+  }
+
+  .news-card {
+    width: 100%;
+  }
+
+  .news-thumb {
+    width: 100%;
+    height: 190px;
+  }
+
+  .news-underline {
+    width: 100%;
+  }
+
+  .news-label {
+    font-size: 20px;
+  }
+
+  .news-headline {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,317 @@
+.Product1 {
+  width: 100%;
+  height: auto;
+  padding-top: 200px;
+}
+.Product1 .center {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.material_box {
+  margin-bottom: 286px;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.title1 {
+  font-size: 24px;
+  font-weight: 300;
+  color: #96b5d1;
+  margin-bottom: 2px;
+}
+.title2 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #96b5d1;
+  margin-bottom: 30px;
+}
+.title3 {
+  font-size: 23px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 107px;
+}
+.materialbox1 {
+  position: relative;
+}
+.img1 img {
+  display: block;
+  width: 1440px;
+  height: 1024px;
+}
+.img2 img {
+  display: block;
+  width: 1440px;
+  height: 1024px;
+}
+.extra_bar {
+  display: none;
+}
+/* --------------------------------- */
+.explain_box1 {
+  width: 100%;
+  max-width: 702px;
+  margin: 0 auto 50px;
+  text-align: right;
+  position: absolute;
+  left: 477px;
+  top: 248px;
+}
+.material_box .explain_texts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.packaging_box .explain_texts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.explain_box2 {
+  width: 100%;
+  max-width: 921px;
+  margin: 0 auto 50px;
+  text-align: left;
+  position: absolute;
+  left: 202px;
+  top: 537px;
+}
+.explain_box3 {
+  width: 100%;
+  max-width: 952px;
+  margin: 0 auto 50px;
+  text-align: left;
+  position: absolute;
+  left: 298px;
+  top: 806px;
+}
+.packaging_box {
+  margin-bottom: 0;
+}
+.packagingbox1 {
+  position: relative;
+}
+.explain_box4 {
+  width: 100%;
+  max-width: 682px;
+  margin: 0 auto 50px;
+  text-align: right;
+  position: absolute;
+  left: 434px;
+  top: 144px;
+}
+.explain_box5 {
+  width: 100%;
+  max-width: 747px;
+  margin: 0 auto 50px;
+  text-align: right;
+  position: absolute;
+  left: 515px;
+  top: 397px;
+}
+.explain_box6 {
+  width: 100%;
+  max-width: 701px;
+  margin: 0 auto 50px;
+  text-align: right;
+  position: absolute;
+  left: 313px;
+  top: 623px;
+}
+.explain_header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+  text-align: right;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.explain1 {
+  font-size: 24px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-align: right;
+}
+.explain2 {
+  font-size: 18px;
+  font-weight: 500;
+  text-align: right;
+  width: 100%;
+}
+.materialbox1 .explain2 {
+  text-align: right;
+}
+.packagingbox1 .explain2 {
+  text-align: left;
+}
+.line_container {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  margin-top: 15px;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #333;
+  border-radius: 50%;
+  top: -1px;
+}
+.bar {
+  height: 1px;
+  background-color: #333;
+  flex-grow: 1;
+}
+/* --------------------- */
+.Tab_br {
+  display: none;
+}
+.Sm_br {
+  display: none;
+}
+/* ------------------- */ /* 다른 것 다 지우고 이 코드로 교체해보세요 */
+.extra_bar {
+  content: '';
+  display: none; /* 무조건 안보이게 강제 */
+  width: 1px;
+  height: 252px;
+  background-color: #333;
+
+  /* 배치 설정 */
+  position: absolute;
+  top: -233px; /* 박스 위로 150px 올림 */
+  left: -203px; /* 점 위치에 맞게 조정 (반응형 따라 조절 필요) */
+  z-index: 9999; /* 최상단으로 올리기 */
+
+}
+/* --------------------------------------------- */
+@media screen and (max-width: 1024px) {
+  /* 용기 설명 사진 조정 */
+  .Product1 .center .img1 img {
+    width: 1024px;
+    object-fit: cover;
+    object-position: right;
+  }
+  /* 용기 설명 길이 조정 */
+  .explain_box1 {
+    max-width: 548px;
+    left: 214px;
+    top: 220px;
+  }
+  .explain_box2 {
+    max-width: 544px;
+    left: 186px;
+  }
+  .explain_box3 {
+    max-width: 655px;
+    left: 200px;
+    top: 733px;
+  }
+  /* br */
+  .PC_br {
+    display: none;
+  }
+  .Tab_br {
+    display: block;
+  }
+  .Sm_br {
+    display: none;
+  }
+  /* 박스 설명 사진 조정 */
+  .Product1 .center .img2 img {
+    width: 1440px;
+    object-fit: cover;
+    object-position: left;
+    margin-left: 315px;
+  }
+  /* 박스 설명 길이 조정 */
+  .explain_box4 {
+    max-width: 580px;
+    left: 747px;
+  }
+  .explain_box5 {
+    max-width: 542px;
+    left: 794px;
+    top: 377px;
+  }
+  .explain_box6 {
+    max-width: 671px;
+    left: 602px;
+  }
+  /* 추가 세로선 */
+  .extra_bar {
+    display: block;
+  }
+}
+/* =----------------------------- */
+
+@media screen and (max-width: 768px) {
+  /* br */
+  .PC_br {
+    display: none;
+  }
+  .Tab_br {
+    display: none;
+  }
+
+  .Sm_br {
+    display: block;
+  }
+  /* 용기 사진 조절 */
+  .Product1 .center .img1 img {
+    margin-right: 150px;
+  }
+  /* 용기 설명 길이 조절 */
+  .Product1 .center .material_box .explain_box1 {
+    max-width: 488px;
+    left: 282px;
+  }
+  .Product1 .center .material_box .explain_box2 {
+    max-width: 440px;
+    left: 292px;
+  }
+  .Product1 .center .material_box .explain_box3 {
+    max-width: 597px;
+    left: 255px;
+    top: 735px;
+  }
+  /* 포장재 사진 조절 */
+  .Product1 .packaging_box .img2 img {
+    margin-left: 508px;
+  }
+  /* 포장재 설명 깅이 조절 */
+  .Product1 .packaging_box .explain_box4 {
+    max-width: 402px;
+    left: 909px;
+  }
+  .Product1 .packaging_box .explain_box5 {
+    max-width: 391px;
+    left: 926px;
+    top: 523px;
+  }
+  .Product1 .packaging_box .explain_box6 {
+    max-width: 309px;
+    left: 1001px;
+    top: 885px;
+  }
+  .explain_box6 .bar {
+    min-width: 80px;
+  }
+  .explain_box6 .explain2 {
+    min-width: 409px;
+  }
+  .extra_bar {
+    display: block;
+  }
+  .extra_bar {
+    display: block;
+  }
+}

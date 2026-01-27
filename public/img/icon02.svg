@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 109.74 109.74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #555;
+        font-family: NotoSansKR-Regular, 'Noto Sans KR';
+        font-size: 8px;
+      }
+
+      .cls-2 {
+        fill: #46853e;
+        font-family: NotoSansKR-SemiBold, 'Noto Sans KR';
+        font-size: 9px;
+        font-weight: 600;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+
+      .cls-4 {
+        fill: #4b8b41;
+      }
+
+      .cls-5 {
+        fill: #a1c53f;
+      }
+
+      .cls-6 {
+        fill: #fff;
+        font-family: NotoSansKR-Bold, 'Noto Sans KR';
+        font-size: 28px;
+        font-weight: 700;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="54.87" x2="109.74" y2="54.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a7c846"/>
+      <stop offset="1" stop-color="#529140"/>
+    </linearGradient>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-5" d="M55.18,30.18v43s-15.49-6.87-17.29-24.47c0,0-.73-7.87-.47-13.93l17.75-4.6Z"/>
+    <path class="cls-4" d="M55.18,30.18v43s15.49-6.87,17.29-24.47c0,0,.73-7.87.47-13.93l-17.75-4.6Z"/>
+    <circle class="cls-3" cx="54.87" cy="54.87" r="51.37"/>
+    <text class="cls-6" transform="translate(46.38 59.53)"><tspan x="0" y="0">A</tspan></text>
+    <text class="cls-1" transform="translate(31.75 26.93)"><tspan x="0" y="0">ESG평가 통합</tspan></text>
+    <text class="cls-2" transform="translate(29.04 84.59)"><tspan x="0" y="0">4년 연속 획득</tspan></text>
+  </g>
+</svg>

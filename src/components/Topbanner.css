@@ -1,0 +1,128 @@
+.top_banner_wrap {
+  width: 100%;
+  position: relative;
+}
+
+.top_banner_img img {
+  width: 100%;
+  display: block;
+  filter: brightness(0.8); /* 이미지 딤 처리 */
+}
+
+.top_text {
+  position: absolute;
+  top: 75px;
+  left: 120px;
+  color: #fff;
+  z-index: 10;
+}
+
+.top_main_title,
+.top_sub_title {
+  font-size: 64px;
+  font-weight: 900;
+}
+
+.top_sub_title {
+  margin-bottom: 24px;
+}
+
+.top_text_box {
+  font-size: 32px;
+  line-height: 1.4;
+  font-weight: 300;
+  color: #fff;
+}
+
+/* 반응형 (1024px) */
+@media (max-width: 1024px) {
+  .top_banner_wrap {
+    width: 100%;
+  }
+
+  /* --- 페이지별 반응형 배너 이미지 (1024px) --- */
+
+  /* Company 페이지 배너 */
+  .company-banner .top_banner_img img {
+    height: 450px;
+    object-fit: cover;
+    content: url('img/cont1.jpg');
+  }
+
+  /* Product 페이지 배너 */
+  .product-banner .top_banner_img img {
+    height: 450px;
+    object-fit: cover;
+    content: url('img/Frame_5.png');
+  }
+
+  /* Commitment 페이지 배너 */
+  .commitment-banner .top_banner_img img {
+    content: url('img/esg_banner_fix_1024.jpg');
+  }
+
+  /* Impact 페이지 배너 */
+  .impact-banner .top_banner_img img {
+    content: url('img/impact_banner_1024.jpg');
+  }
+
+  .top_text {
+    top: 83px;
+    left: 90px;
+    right: 90px; /* 오른쪽 여백 추가 */
+  }
+
+  .top_main_title,
+  .top_sub_title {
+    font-size: 48px; /* 폰트 크기 축소 */
+  }
+
+  .top_text_box {
+    font-size: 20px; /* 폰트 크기 축소 */
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 768px) {
+  /* --- 페이지별 반응형 배너 이미지 (768px) --- */
+
+  /* Company 페이지 배너 */
+  .company-banner .top_banner_img img {
+    height: 450px;
+    object-fit: cover;
+    content: url('img/cont1.jpg');
+  }
+
+  /* Product 페이지 배너 */
+  .product-banner .top_banner_img img {
+    height: 450px;
+    object-fit: cover;
+    content: url('img/Frame_5.png');
+  }
+
+  /* Commitment 페이지 배너 */
+  .commitment-banner .top_banner_img img {
+    content: url('img/esg_banner_fix_768.jpg');
+  }
+
+  /* Impact 페이지 배너 */
+  .impact-banner .top_banner_img img {
+    content: url('img/impact_banner_768.jpg');
+  }
+
+  .top_text {
+    top: 76px;
+    left: 40px;
+    right: 40px; /* 오른쪽 여백도 추가하여 텍스트가 잘리지 않도록 함 */
+  }
+
+  .top_main_title,
+  .top_sub_title {
+    font-size: 38px; /* 폰트 크기 축소 */
+  }
+
+  .top_text_box {
+    font-size: 16px; /* 폰트 크기 축소 */
+    line-height: 1.6;
+  }
+}
