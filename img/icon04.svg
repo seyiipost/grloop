@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 109.74 109.74">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: url(#linear-gradient);
+        stroke-width: 7px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-6 {
+        fill: #555;
+        font-size: 6.69px;
+      }
+
+      .cls-6, .cls-7 {
+        font-family: NotoSansKR-Bold, 'Noto Sans KR';
+        font-weight: 700;
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-2 {
+        stroke: url(#linear-gradient-2);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-3 {
+        stroke: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        stroke: url(#linear-gradient-4);
+        stroke-linecap: round;
+      }
+
+      .cls-7 {
+        fill: #333;
+        font-size: 7.81px;
+      }
+
+      .cls-10 {
+        letter-spacing: -.03em;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="54.87" x2="109.74" y2="54.87" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#224388"/>
+      <stop offset="1" stop-color="#44c769"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="37.7" y1="33.38" x2="72.87" y2="33.38" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="47.54" y1="33.04" x2="59.18" y2="33.04" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="47.78" y1="35.97" x2="54.33" y2="35.97" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="51.88" y1="43.66" x2="59.9" y2="43.66" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="30.28" y1="72.35" x2="49.3" y2="72.35" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <circle class="cls-1" cx="54.87" cy="54.87" r="51.37"/>
+    <path class="cls-2" d="M50.08,44.26h-6.5s-5.38,0-5.38-6.8c0,0-.27-6.07,5.94-6.77,0,0,.64-6.65,8.36-8.15,0,0,4.85-1.02,8.82,3.4,0,0,1.63,1.93,2.23,4.63,0,0,5.52-1.02,7.67,2.62,0,0,2.17,3.42.52,7.7,0,0-1.03,3.99-9.88,3.37"/>
+    <path class="cls-3" d="M58.3,27.92s-6.28-.62-9.63,3.73c0,0-1.95,2.62.97,6.12,0,0,2.5,1.4,5.2-.88,0,0,1.4-.93,2.03-4.4,0,0-.02-2.4,1.43-4.57Z"/>
+    <path class="cls-4" d="M48.28,40.57s.4-4.23,5.55-9.2"/>
+    <polygon class="cls-8" points="53.95 44.26 51.88 44.26 55.98 39.91 59.9 44.26 57.97 44.26 57.97 47.41 53.98 47.41 53.95 44.26"/>
+    <path class="cls-9" d="M42.35,63.24h-4.72l-7.35,18.13h4.3s.95-.17,1.38-1.98l.6-1.92h6.48l.85,2.62s.42,1.38,1.28,1.38h4.12l-6.95-18.23ZM37.54,73.32l2.2-6.47,2.3,6.47h-4.5Z"/>
+    <text class="cls-7" transform="translate(24.78 58.45)"><tspan x="0" y="0">Clim</tspan><tspan class="cls-10" x="17.48" y="0">at</tspan><tspan x="24.99" y="0">e Chan</tspan><tspan class="cls-5" x="51.03" y="0">g</tspan><tspan x="55.5" y="0">e</tspan></text>
+    <text class="cls-6" transform="translate(48.61 71.07)"><tspan x="0" y="0">리더십A획득</tspan></text>
+  </g>
+</svg>
