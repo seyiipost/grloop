@@ -27,7 +27,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 1 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/beawax.jpg' alt='비왁스' />
+              <img src={`${import.meta.env.base_urlbase_url}img/beawax.jpg' alt='비왁스' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>
@@ -45,7 +45,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 2 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/award.png' alt='어워드' />
+              <img src={`${import.meta.env.base_urlbase_url}img/award.png' alt='어워드' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>
@@ -62,7 +62,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 3 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/beachclean.png' alt='해변청소' />
+              <img src={`${import.meta.env.base_urlbase_url}img/beachclean.png' alt='해변청소' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>
@@ -79,7 +79,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 4 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/online.jpg' alt='온라인유통' />
+              <img src={`${import.meta.env.base_urlbase_url}img/online.jpg' alt='온라인유통' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>
@@ -96,7 +96,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 5 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/pcr.png' alt='pcr공법' />
+              <img src={`${import.meta.env.base_urlbase_url}img/pcr.png' alt='pcr공법' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>
@@ -113,7 +113,7 @@ const Main_cont4 = ({ scrollRefs, viewRefs }) => {
           {/* 카드 6 */}
           <div className='news-card'>
             <div className='news-thumb'>
-              <img src='/img/soap.jpg' alt='패키징' />
+              <img src={`${import.meta.env.base_urlbase_url}img/soap.jpg' alt='패키징' />
             </div>
             <h4 className='news-label'>News Release</h4>
             <p className='news-headline'>

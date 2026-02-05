@@ -7,10 +7,10 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
 
   // 슬라이드 이미지 배열
   const slides = [
-    "/img/product1.jpg",
-    "/img/product2.jpg",
-    "/img/product3.jpg",
-    "/img/product4.jpg",
+    `${import.meta.env.BASE_URL}img/product1.jpg`,
+    `${import.meta.env.BASE_URL}img/product2.jpg`,
+    `${import.meta.env.BASE_URL}img/product3.jpg`,
+    `${import.meta.env.BASE_URL}img/product4.jpg`,
   ];
 
   const handlePrevSlide = () => {
@@ -22,7 +22,7 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
   };
 
   useEffect(() => {
-    if (isPaused) return; // 마우스 호버 시 멈춤 !!
+    if (isPaused) return;
 
     const timer = setInterval(() => {
       handleNextSlide();
@@ -36,13 +36,12 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
       <div id='container'>
         <div
           ref={(el) => {
-            // Main.jsx로부터 받은 ref와 viewRef를 첫 번째 구역에 설정
             if (scrollRefs?.p1Ref) scrollRefs.p1Ref.current = el;
             if (viewRefs?.p1ViewRef) viewRefs.p1ViewRef(el);
           }}
         >
           <div className='slogan' data-aos='fade-up'>
-            <img src='/img/slogan.svg' alt='슬로건' />
+            <img src={`${import.meta.env.BASE_URL}img/slogan.svg`} alt='슬로건' />
           </div>
 
           <div className='section-1' data-aos='fade-up'>
@@ -56,7 +55,7 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
 
           <div className='card-container' data-aos='fade-up'>
             <div className='card card-1'>
-              <img src='/img/fromstart.png' />
+              <img src={`${import.meta.env.BASE_URL}img/fromstart.png`} />
               <span>FROM START</span>
               <p>
                 시작 부터 끝<br /> 모든 과정을
@@ -64,7 +63,7 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
               </p>
             </div>
             <div className='card card-2'>
-              <img src='/img/to_retun.png' />
+              <img src={`${import.meta.env.BASE_URL}img/to_retun.png`} />
               <span className='to-r'>TO RETURN</span>
               <p>
                 지속가능한
@@ -73,7 +72,7 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
               </p>
             </div>
             <div className='card card-3'>
-              <img src='/img/bydesign.png' />
+              <img src={`${import.meta.env.BASE_URL}img/bydesign.png`} />
               <span>BY DESIGN</span>
               <p>
                 일상의
@@ -88,7 +87,6 @@ const Main_cont1 = ({ scrollRefs, viewRefs }) => {
         <div
           className='section-2'
           ref={(el) => {
-            // Main.jsx로부터 받은 ref와 viewRef를 두 번째 구역에 설정
             if (scrollRefs?.p2Ref) scrollRefs.p2Ref.current = el;
             if (viewRefs?.p2ViewRef) viewRefs.p2ViewRef(el);
           }}
